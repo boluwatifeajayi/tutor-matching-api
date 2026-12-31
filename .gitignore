@@ -3,3 +3,9 @@
 node_modules
 
 \node_modules
+
+# local env files (copy .env.example)
+.env
+.env.*
+!.env.example
+.DS_Store
